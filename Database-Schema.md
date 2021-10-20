@@ -21,7 +21,7 @@
 | name            | String(255)  | Not Null          |
 | ticker          | String(4)    | Not Null, unique  |
 | price           | Int          | Not Null          |
-| about           | String(255)  | Not Null          |
+| about           | String(1200) | Not Null          |
 | created_at      | Date         | Not Null          |
 | updated_at	  | Date         | Not Null          |
 * `ticker unique:true`
