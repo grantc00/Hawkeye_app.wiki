@@ -33,6 +33,7 @@
 | ID              | Int          | Not Null, Primary |
 | user_id         | Int          | Not Null, FK      |
 | stock_id        | Int          | Not Null, FK      |
+| ticker          | String(4)    | Not Null, FK      |
 | cost            | Int          | Not Null          |
 | shares          | Int          | Not Null          |
 | created_at      | Date         | Not Null          |
