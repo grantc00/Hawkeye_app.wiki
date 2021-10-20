@@ -8,7 +8,7 @@
 | last-name       | String(255)  | Not Null          |
 | email           | String(255)  | Not Null, Unique  |
 | buying_power    | Int          | Not Null          |
-| password        | String(50)   | Not Null          |
+| password        | String(255)   | Not Null          |
 | created_at      | Date         | Not Null          |
 | updated_at	  | Date         | Not Null          |
 * `email unique:true`
