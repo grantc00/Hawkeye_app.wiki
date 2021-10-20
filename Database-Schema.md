@@ -47,6 +47,7 @@
 | ID              | Int          | Not Null, Primary |
 | user_id         | Int          | Not Null, FK      |
 | stock_id        | Int          | Not Null, FK      |
+| title           | String(50)   | Not Null          |
 | emoji           | String       | Not Null          |
 | created_at      | Date         | Not Null          |
 | updated_at	  | Date         | Not Null          |
