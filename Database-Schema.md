@@ -8,7 +8,7 @@
 | last-name       | String(255)  | Not Null          |
 | email           | String(255)  | Not Null, Unique  |
 | buying_power    | Int          | Not Null          |
-| password        | String(255)   | Not Null          |
+| password        | String(255)  | Not Null          |
 | created_at      | Date         | Not Null          |
 | updated_at	  | Date         | Not Null          |
 * `email unique:true`
@@ -32,9 +32,8 @@
 |-----------------|--------------|-------------------|
 | ID              | Int          | Not Null, Primary |
 | user_id         | Int          | Not Null, FK      |
-| stock_id        | Int          | Not Null, FK      |
 | ticker          | String(4)    | Not Null, FK      |
-| cost            | Int          | Not Null          |
+| cost            | Float        | Not Null          |
 | shares          | Int          | Not Null          |
 | created_at      | Date         | Not Null          |
 | updated_at	  | Date         | Not Null          |
